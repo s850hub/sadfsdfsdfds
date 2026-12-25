@@ -1,0 +1,20 @@
+{
+  "key.category.easymine.controls": "EasyMine",
+  "key.easymine.toggle": "Включить / выключить EasyMine",
+  "key.easymine.next_mode": "Переключить режим добычи",
+  "message.easymine.enabled": "EasyMine включён. ЛКМ — добыть выбранный блок.",
+  "message.easymine.disabled": "EasyMine выключен.",
+  "message.easymine.mode": "Режим: %s",
+  "message.easymine.server_required": "Для однокликовой добычи установи EasyMine также на сервер.",
+  "message.easymine.broken": "EasyMine: добыто блоков — %s",
+  "message.easymine.nothing_broken": "EasyMine: блоки не удалось добыть.",
+  "mode.easymine.single": "Один блок",
+  "mode.easymine.area": "Область",
+  "mode.easymine.same_blocks": "Одинаковые блоки",
+  "screen.easymine.title": "Настройки EasyMine",
+  "screen.easymine.enabled": "EasyMine включён: %s",
+  "screen.easymine.mode": "Режим: %s",
+  "screen.easymine.width": "Ширина области: %s",
+  "screen.easymine.height": "Высота области: %s",
+  "message.easymine.axe_tree": "Топор + бревно: автоматически добываются дерево и связанная листва."
+}

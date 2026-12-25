@@ -1,0 +1,20 @@
+{
+  "key.category.easymine.controls": "EasyMine",
+  "key.easymine.toggle": "Toggle EasyMine",
+  "key.easymine.next_mode": "Cycle mining mode",
+  "message.easymine.enabled": "EasyMine enabled. Left-click a block to mine.",
+  "message.easymine.disabled": "EasyMine disabled.",
+  "message.easymine.mode": "Mode: %s",
+  "message.easymine.server_required": "Install EasyMine on the server for one-click mining.",
+  "message.easymine.broken": "EasyMine: blocks mined — %s",
+  "message.easymine.nothing_broken": "EasyMine: no blocks could be mined.",
+  "mode.easymine.single": "Single block",
+  "mode.easymine.area": "Area",
+  "mode.easymine.same_blocks": "Connected same blocks",
+  "screen.easymine.title": "EasyMine Settings",
+  "screen.easymine.enabled": "EasyMine enabled: %s",
+  "screen.easymine.mode": "Mode: %s",
+  "screen.easymine.width": "Area width: %s",
+  "screen.easymine.height": "Area height: %s",
+  "message.easymine.axe_tree": "Axe + log: connected logs and leaves are harvested automatically."
+}
